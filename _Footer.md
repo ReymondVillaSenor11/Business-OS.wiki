@@ -1,0 +1,1 @@
+![](https://www.vogue.com/article/margot-robbie-barbie-summer-cover-2023-interview)
